@@ -1,3 +1,6 @@
+##Running-Tracker dokumentációja
+A dokumentáció [itt](Dokumentáció) érhető el.
+
 ### Technikai beállítások
 A szükséges technikai beállítások [itt](Technikai-beállítások) érhetők el.
 
