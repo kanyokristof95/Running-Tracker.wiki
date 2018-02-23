@@ -1,2 +1,2 @@
 # Running Tracker
-A szükséges technikai adatok, illetve azok leírása [itt](asd) érhető el.
+A szükséges technikai adatok, illetve azok leírása [itt](Fejlesztői-leírás) érhető el.
