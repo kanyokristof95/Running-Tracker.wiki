@@ -8,4 +8,4 @@
 * A Visual Studio-ban a megfelelő eszköz kiválasztása
 * **Megjegyzés**:
   * Néha letiltja az "USB hibakeresés"-t, ilyenkor újra engedélyezni kell
-  * Amennyiben ennek ellenére sem működik megfelelően, akkor részlete leírás [itt](https://developer.xamarin.com/guides/android/getting_started/installation/set_up_device_for_development/) található
+  * Amennyiben ennek ellenére sem működik megfelelően, akkor részletes leírás [itt](https://developer.xamarin.com/guides/android/getting_started/installation/set_up_device_for_development/) található
