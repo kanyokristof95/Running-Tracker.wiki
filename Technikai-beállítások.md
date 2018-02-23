@@ -1,4 +1,5 @@
-**Fejlesztőkörnyezet:** Visual Studio 2017 15.5.7
+### Fejlesztőkörnyezet
+*Visual Studio 2017 15.5.7
 
 **Szükséges workload-ok:**
 * .Net desktop development
