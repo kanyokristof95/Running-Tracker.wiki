@@ -4,4 +4,8 @@
 * Telefonon: Beállítások -> A telefonról -> Build-szám (7-szer kell rákattintani)
 * Telefonon: Beállítások -> Fejlesztői lehetőségek -> USB hibakeresés és a Fejlesztői lehetőségek bekapcsolása
 * A telefon összekötéssel a számítógéppel USB kábel segítségével
+* Az adatokhoz való hozzáférés engedélyezése
 * A Visual Studio-ban a megfelelő eszköz kiválasztása
+* **Megjegyzés**
+* * Néha letiltja az "USB hibakeresés"-t, ilyenkor újra engedélyezni kell
+* * Amennyiben ennek ellenére sem működik megfelelően, akkor részlete leírás [itt](https://developer.xamarin.com/guides/android/getting_started/installation/set_up_device_for_development/) található
