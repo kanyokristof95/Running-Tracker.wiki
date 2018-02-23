@@ -1,3 +1,0 @@
-Tisztelt látogató!
-
-...
