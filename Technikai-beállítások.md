@@ -1,7 +1,7 @@
 ### Fejlesztőkörnyezet
 * Visual Studio 2017 15.5.7
 
-**Szükséges workload-ok:**
+### Szükséges workload-ok:
 * .Net desktop development
 * Mobile development with .NET:
   * Xamarin Workbooks
@@ -14,10 +14,10 @@
   * Google Android Emulator (API level 25)
   * Intel Hardware Accelerated Execution Manager (HAXM) (global installer)
 
-**Új projekt:**
+### Új projekt:
 * File -> New -> Project -> Android -> Blank App
 
-**Alkalmazás Android-on való futtatása:**
+### Alkalmazás Android-on való futtatása:
 * Telefonon: Beállítások -> A telefonról -> Build-szám (7-szer kell rákattintani)
 * Telefonon: Beállítások -> Fejlesztői lehetőségek -> USB hibakeresés és a Fejlesztői lehetőségek bekapcsolása
 * A telefon összekötéssel a számítógéppel USB kábel segítségével
@@ -28,6 +28,6 @@
   * A projekt futtatását érdemes telefonon keresztül futtatni (USB-n keresztül), de ha ez nem lehetséges, akkor Android Emulator-ral érdemes
   * Amennyiben ennek ellenére sem működik megfelelően, akkor részletes leírás [itt](https://developer.xamarin.com/guides/android/getting_started/installation/set_up_device_for_development/) található
 
-**Egyéb szükséges programok:**
+### Egyéb szükséges programok:
 * UML diagramokhoz: Enterprise Architect 12.0.1215 Corporate Edition
 * Drótváztervhez: Balsamiq Mockups 3
