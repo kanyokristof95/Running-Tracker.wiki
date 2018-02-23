@@ -18,8 +18,8 @@
 * File -> New -> Project -> Android -> Blank App
 
 ### Alkalmazás Android-on való futtatása:
-* Telefonon: Beállítások -> A telefonról -> Build-szám (7-szer kell rákattintani)
-* Telefonon: Beállítások -> Fejlesztői lehetőségek -> USB hibakeresés és a Fejlesztői lehetőségek bekapcsolása
+* **Telefonon:** Beállítások -> A telefonról -> Build-szám (7-szer kell rákattintani)
+* **Telefonon:** Beállítások -> Fejlesztői lehetőségek -> "USB hibakeresés" és a "Fejlesztői lehetőségek" bekapcsolása
 * A telefon összekötéssel a számítógéppel USB kábel segítségével
 * Az adatokhoz való hozzáférés engedélyezése
 * A Visual Studio-ban a megfelelő eszköz kiválasztása
