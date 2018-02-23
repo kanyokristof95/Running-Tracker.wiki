@@ -26,3 +26,7 @@
   * Néha letiltja az "USB hibakeresés"-t, ilyenkor újra engedélyezni kell
   * A projekt futtatását érdemes telefonon keresztül futtatni (USB-n keresztül), de ha ez nem lehetséges, akkor Android Emulator-ral érdemes
   * Amennyiben ennek ellenére sem működik megfelelően, akkor részletes leírás [itt](https://developer.xamarin.com/guides/android/getting_started/installation/set_up_device_for_development/) található
+
+**Egyéb szükséges programok:**
+* UML diagramokhoz: Enterprise Architect 12.0.1215 Corporate Edition
+* Drótváztervhez: Balsamiq Mockups 3
