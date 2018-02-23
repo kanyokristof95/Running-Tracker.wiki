@@ -1,5 +1,19 @@
 **Fejlesztőkörnyezet:** Visual Studio 2017 15.5.7
 
+**Szükséges workload-ok:**
+* .Net desktop development
+* Mobile development with .NET:
+  * Xamarin Workbooks
+  * Xamarin profiler
+  * Xamarin Remoted Simulator
+  * Xamarin SDK Manager
+  * Android NDK (R138)
+  * Android SDK setuo (API level 25)
+  * Java SE Development Kit (8.0.1120.15)
+  * Google Android Emulator (API level 25)
+  * Intel Hardware Accelerated Execution Manager (HAXM) (global installer)
+
+
 **Alkalmazás Android-on való futtatása:**
 * Telefonon: Beállítások -> A telefonról -> Build-szám (7-szer kell rákattintani)
 * Telefonon: Beállítások -> Fejlesztői lehetőségek -> USB hibakeresés és a Fejlesztői lehetőségek bekapcsolása
