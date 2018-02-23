@@ -6,6 +6,6 @@
 * A telefon összekötéssel a számítógéppel USB kábel segítségével
 * Az adatokhoz való hozzáférés engedélyezése
 * A Visual Studio-ban a megfelelő eszköz kiválasztása
-* **Megjegyzés**
-* * Néha letiltja az "USB hibakeresés"-t, ilyenkor újra engedélyezni kell
-* * Amennyiben ennek ellenére sem működik megfelelően, akkor részlete leírás [itt](https://developer.xamarin.com/guides/android/getting_started/installation/set_up_device_for_development/) található
+* **Megjegyzés**:
+  * Néha letiltja az "USB hibakeresés"-t, ilyenkor újra engedélyezni kell
+  * Amennyiben ennek ellenére sem működik megfelelően, akkor részlete leírás [itt](https://developer.xamarin.com/guides/android/getting_started/installation/set_up_device_for_development/) található
