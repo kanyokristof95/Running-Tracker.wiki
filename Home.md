@@ -1,4 +1,4 @@
-##Running-Tracker dokumentációja
+### Running-Tracker dokumentációja
 A dokumentáció [itt](Dokumentáció) érhető el.
 
 ### Technikai beállítások
