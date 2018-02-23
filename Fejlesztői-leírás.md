@@ -13,6 +13,8 @@
   * Google Android Emulator (API level 25)
   * Intel Hardware Accelerated Execution Manager (HAXM) (global installer)
 
+**Új projekt:**
+* File -> New -> Project -> Android -> Blank App
 
 **Alkalmazás Android-on való futtatása:**
 * Telefonon: Beállítások -> A telefonról -> Build-szám (7-szer kell rákattintani)
