@@ -1,3 +1,3 @@
 ### Technikai beállítások
-A szükséges technikai adatok, illetve azok leírása [itt](Fejlesztői-leírás) érhető el.
+A szükséges technikai beállítások [itt](Fejlesztői-leírás) érhetők el.
 
