@@ -33,8 +33,8 @@
 * **Drótváztervhez:** Balsamiq Mockups 3
 
 ### APK kiexportálása
-* <ProjectName>->Properties->Android options->"Use Shared Runtime" kikapcsolása
-* <ProjectName>->Archive->Distribute (miután befejeződött a feldolgozás)->Ad Hoc->Signing Identify->Save As
+* < ProjectName >->Properties->Android options->"Use Shared Runtime" kikapcsolása
+* < ProjectName >->Archive->Distribute (miután befejeződött a feldolgozás)->Ad Hoc->Signing Identify->Save As
 * A telefonra felmásolni az archivált APK állományt, és feltelepíteni
 * Miután elvégeztük a kiexportálást, vissza kell állítani a "Use Shared Runtime"-ot, különben a deploy folyamatnál hibát fog jelezni (amennyiben Android emulator-ral akarjuk fordítani)
 
