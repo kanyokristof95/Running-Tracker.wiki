@@ -31,3 +31,6 @@
 ### Egyéb szükséges programok:
 * **UML diagramokhoz:** Enterprise Architect 12.0.1215 Corporate Edition
 * **Drótváztervhez:** Balsamiq Mockups 3
+
+### Térkép integrálás:
+* Részletes leírás [itt](https://github.com/kanyokristof95/Running-Tracker/issues/5) olvasható
