@@ -4,7 +4,7 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 
 # Tervezés
 ## Felhasználói eset diagram
-TODO
+A felhasználói eset diagram [itt](https://github.com/kanyokristof95/Running-Tracker/tree/master/Dokumentacio/Use_case) érhető el.
 ## Drótvázterv
 TODO
 
