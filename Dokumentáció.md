@@ -8,6 +8,27 @@ A felhasználói eset diagram [itt](https://github.com/kanyokristof95/Running-Tr
 ## Drótvázterv
 TODO
 
+# Feladatmegosztás
+## Dóri
+* Settings ablak megírása (férfi/nő, testsúly, magasság, figyelmeztetési értékek (idő, táv)) bekérése és mentése
+* Futás részletes adatait tartalmazó ablak modelljének megírása (futás értékeinek beolvasása és kiértékelése 
+	(idő, táv, átlagsebesség, kalória, ...))
+## Pisti
+* View-k megírása (Main (futó ablak), History, Aktuális futás adatai (rövid klikk), Aktuális futás térképen (hosszú klikk), Settings)
+* Futás során a GPS adatokból a térképre rajzolás (lassú, közepes és gyors tempó)
+
+## Kristóf
+* Google Maps API integráció
+* GPS jelfeldolgozás
+* Perzisztencia réteg (Aktuális és eddigi futások)
+
+## Közös
+* Feladat specifikálása
+* Dokumentáció elkészítése
+* UML diagramok elkészítése
+* Tesztelés
+
+
 # Továbbfejlesztési lehetőségek
 ## Facebook integráció
 Az alkalmazásból be lehet jelentkezni a Facebook közösségi oldalra, ekkor névre szólóan köszönt, illetve a futás eredményeit meg is lehet osztani ismerőseinkkel.
