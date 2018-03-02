@@ -18,6 +18,12 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 ### Beállítások képernyő
 [![SettingsActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/Settings.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/Settings.png)
 
+## Osztály diagram
+TODO
+
+## Komponens diagram
+TODO
+
 # Feladatmegosztás
 ## Dóri
 * Settings ablak megírása (férfi/nő, testsúly, magasság, figyelmeztetési értékek (idő, táv)) bekérése és mentése
