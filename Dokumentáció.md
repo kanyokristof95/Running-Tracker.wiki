@@ -19,7 +19,7 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 [![SettingsActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/Settings.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/Settings.png)
 
 ## Osztály diagram
-[![Osztály diagram](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/ClassDiagram.JPG)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/ClassDiagram.JPG)
+[![Osztály diagram](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/ClassDiagram.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/ClassDiagram.png)
 
 # Feladatmegosztás
 ## Dóri
