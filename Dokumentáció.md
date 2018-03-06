@@ -4,25 +4,22 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 
 # Tervezés
 ## Felhasználói eset diagram
-[![Felhasználói eset diagram](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Use_case/use_case.JPG)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Use_case/use_case.JPG)
+[![Felhasználói eset diagram](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/UseCase.JPG)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/UseCase.JPG)
 ## Drótvázterv
 ### Futás képernyő
-[![MainActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/MainActivity.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/MainActivity.png)
+[![MainActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/MainActivity.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/MainActivity.png)
 
 ### Előzmények képernyő
-[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/HistoryActivity-1.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/HistoryActivity-1.png)
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/HistoryActivity-1.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/HistoryActivity-1.png)
 
 ### Korábbi futás képernyő
-[![OlderRunningActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/OlderRunningActivity.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/OlderRunningActivity.png)
+[![OlderRunningActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/OlderRunningActivity.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/OlderRunningActivity.png)
 
 ### Beállítások képernyő
-[![SettingsActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/Settings.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Dokumentacio/Mockup/Export/Settings.png)
+[![SettingsActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/Settings.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Mockup/Export/Settings.png)
 
 ## Osztály diagram
-TODO
-
-## Komponens diagram
-TODO
+[![Osztály diagram](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/ClassDiagram.JPG)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/UML/Export/ClassDiagram.JPG)
 
 # Feladatmegosztás
 ## Dóri
