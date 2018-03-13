@@ -40,3 +40,6 @@
 
 ### Térkép integrálás:
 * Részletes leírás [itt](https://github.com/kanyokristof95/Running-Tracker/issues/5) olvasható
+
+### Felhasznált tartalmak
+A programban szereplő ikonok a [https://material.io/icons/](https://material.io/icons/) oldalról származnak.
