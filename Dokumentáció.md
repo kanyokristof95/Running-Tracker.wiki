@@ -46,6 +46,21 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 ### Program ikon
 [![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/ProgrammeIcon.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/ProgrammeIcon.png)
 
+### Program kezdőképernyője
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Home.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Home.png)
+
+### Futás közben
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Duringrunning.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Duringrunning.png)
+
+### Korábbi futások
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/History.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/History.png)
+
+### Korábbi futás megjelenítése
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/OldRunning.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/OldRunning.png)
+
+### Beállítások
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Settings.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Settings.png)
+
 # Továbbfejlesztési lehetőségek
 ## Facebook integráció
 Az alkalmazásból be lehet jelentkezni a Facebook közösségi oldalra, ekkor névre szólóan köszönt, illetve a futás eredményeit meg is lehet osztani ismerőseinkkel.
