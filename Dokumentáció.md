@@ -42,7 +42,9 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 * Tesztelés
 
 # Megvalósított változat
-TODO
+## Képernyőképek
+### Program ikon
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/ProgrammeIcon.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/ProgrammeIcon.png)
 
 # Továbbfejlesztési lehetőségek
 ## Facebook integráció
