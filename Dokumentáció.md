@@ -47,19 +47,19 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 [![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/ProgrammeIcon.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/ProgrammeIcon.png)
 
 ### Program kezdőképernyője
-[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Home.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Home.png)
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/Home.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/Home.png)
 
 ### Futás közben
-[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Duringrunning.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Duringrunning.png)
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/Duringrunning.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/Duringrunning.png)
 
 ### Korábbi futások
-[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/History.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/History.png)
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/History.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/History.png)
 
 ### Korábbi futás megjelenítése
-[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/OldRunning.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/OldRunning.png)
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/OldRunning.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/OldRunning.png)
 
 ### Beállítások
-[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Settings.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/ScreenShots/Settings.png)
+[![HistoryActivity](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/Settings.png)](https://raw.githubusercontent.com/kanyokristof95/Running-Tracker/master/Documentation/Screenshots/Settings.png)
 
 # Továbbfejlesztési lehetőségek
 ## Facebook integráció
