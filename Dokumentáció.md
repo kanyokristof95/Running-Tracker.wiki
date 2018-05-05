@@ -41,6 +41,8 @@ A futás megkezdése után nyomon követhető az eddig megtett útvonal térkép
 * UML diagramok elkészítése
 * Tesztelés
 
+# Megvalósított változat
+TODO
 
 # Továbbfejlesztési lehetőségek
 ## Facebook integráció
